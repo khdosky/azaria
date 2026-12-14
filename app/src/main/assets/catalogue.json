@@ -1,0 +1,607 @@
+{
+  "appName": "Albaniy Zaria",
+  "subtitle": "The Scholarly Audio Archive",
+  "reciter": "Sheikh Albaniy Zaria",
+  "collections": [
+    {
+      "id": "muqaddimmar-sunnah",
+      "title": "Muqaddimmah Sunnah",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "muqaddimmar-sunnah-001",
+          "title": "01. Baghawiy 1",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/muqaddimmar-sunnah/01._Baghawiy_1.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "sharhus-sunnah",
+      "title": "Sharhus Sunnah",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "sharhus-sunnah-001",
+          "title": "20. Sharhus Sunnah",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Sharhus-Sunnah/20.%20Sharhus%20sunnah.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "hamawiyyah",
+      "title": "Hamawiyyah",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "hamawiyyah-001",
+          "title": "01. Hamawiyyah",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Hamawiyyah/01._Hamawiyyah.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "fiqhus-seerah",
+      "title": "Fiqhus Seerah",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "fiqhus-seerah-001",
+          "title": "01. Seerah",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Fiqhus-Seerah/01._Seerah.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "fiqhus-seerah-b",
+      "title": "Fiqhus Seerah B",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "fiqhus-seerah-b-001",
+          "title": "101. Seera",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Fiqhus-Seerah-B/101._Seera.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "sahihul-bukhaariy-a",
+      "title": "Sahihul Bukhaariy A",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "sahihul-bukhaariy-a-001",
+          "title": "0. Muqaddima A",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Albaniy-Sahihul-Bukhaariy/0._Muqaddima_A.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "sahihul-bukhaariy-b",
+      "title": "Sahihul Bukhaariy B",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "sahihul-bukhaariy-b-001",
+          "title": "Bukhaariy 100",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Albaniy-Sahihul-Bukhaariy_B/Bukhaariy_100.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "sahihul-bukhaariy-c",
+      "title": "Sahihul Bukhaariy C",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "sahihul-bukhaariy-c-001",
+          "title": "Bukhaariy 201",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Albaniy-Sahihul-Bukhaariy_C/Bukhaariy_201.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "tafseer-a",
+      "title": "Albaniy Tafseer",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "tafseer-a-001",
+          "title": "00. Muqddima A",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Albaniy-Tafseer/00.%20Muqddima%20A.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "tafseer-b",
+      "title": "Albaniy Tafseer B",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "tafseer-b-001",
+          "title": "101. Tafseer",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Albaniy-Tafseer-B/101.%20Tafseer.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "tafseer-anfaal-maryam-jumaat",
+      "title": "Tafseer Anfal, Maryam and Juma'at",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "tafseer-anfaal-maryam-jumaat-001",
+          "title": "Maryam 1",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Albaniy-Tafseer-Suratul_Al-Anfal-Maryam-Juma-at/Maryam%201.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "tadweenus-sunnah",
+      "title": "Tadweenus Sunnah",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "tadweenus-sunnah-001",
+          "title": "01. Tadween",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Tadweenus-Sunnah/01._Tadween.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "tibbun-nabawiy",
+      "title": "Tibbun Nabawiy",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "tibbun-nabawiy-001",
+          "title": "01. Tibbun Nabawiy",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Tibbun_Nabawiy/01._Tibbun_Nabawiy.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "nailul-autar",
+      "title": "Nailul Autar",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "nailul-autar-001",
+          "title": "01. Nailul Au-Tar",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Nailul-Au-Tar/01_Nailul%20Au-Tar.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "kabair",
+      "title": "Kaba'ir",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "kabair-001",
+          "title": "01. Kaba'ir",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Kaba-ir/01._Kaba_ir.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "gulma",
+      "title": "Gulma",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "gulma-001",
+          "title": "01. Gulma",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Gulma/01.%20Gulma.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "aqeedah",
+      "title": "Aqeedah",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "aqeedah-001",
+          "title": "01. Aqeedah",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Aqeedah/01._Aqeedah.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "umdah-yola",
+      "title": "Umdah Yola",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "umdah-yola-001",
+          "title": "Umdah Yola 1",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Umdah-Yola/Umdah_Yola_1.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "tamam",
+      "title": "Tamam",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "tamam-001",
+          "title": "01. Tamam",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Tamam/01._Tamam.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "ahkamul-janaiz",
+      "title": "Ahkamul Jana'iz",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "ahkamul-janaiz-001",
+          "title": "01. Ahkamul Jana'iz",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Ahkamul-Jana-iz/01._Ahkamul_Jana_iz.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "wasidiyyah",
+      "title": "Wasidiyyah",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "wasidiyyah-001",
+          "title": "1. Wasidiyyah",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Wasidiyyah/1._Wasidiyyah.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "watheeqatul-ikhwan",
+      "title": "Watheeqatul Ikhwan",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "watheeqatul-ikhwan-001",
+          "title": "01. Watheeqah",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Watheeqatul-Ikhwan/01._Watheeqah.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "subulus-salam",
+      "title": "Subulus Salam",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "subulus-salam-001",
+          "title": "01. Subulus Salam",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Subulus-Salam/01%20Subulus%20Salam.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "tamyeezul-muslimeen",
+      "title": "Tamyeezul Muslimeen",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "tamyeezul-muslimeen-001",
+          "title": "01. Tamyeezul Muslimeen",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Tamyeezul-Muslimeen/01%20Tamyeezul%20Muslimeen.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "jahiliyya",
+      "title": "Jahiliyya",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "jahiliyya-001",
+          "title": "Jahiliyyah 1",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/JAHILIYYA/JAHILIYYAH_1.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "farin-sako",
+      "title": "Farin Sako",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "farin-sako-001",
+          "title": "Farin Sako 1",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Farin-Sako/Farin%20Sako%201.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "lectures",
+      "title": "Lectures by Sheikh Albaniy Zaria",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "lectures-001",
+          "title": "001A. Hukuncin Laya",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Lectures-by-Sheikh-Albaniy-Zaria/001A.%20HUKUNCIN%20LAYA.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "gurbacewar-tarbiyya",
+      "title": "Gurbacewar Tarbiyya",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "gurbacewar-tarbiyya-001",
+          "title": "001.A. Gurbacewar Tarbiyya",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Gurbacewar-Tarbiyya/001.A.GURBACEWAR%20TARBIYYA.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "shirka-da-illolinta",
+      "title": "Shirka da Illolinta",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "shirka-da-illolinta-001",
+          "title": "01. Shirka da Illolinta",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Shirka-da-Illolinta/01%20Shirka%20da%20Illolinta.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "kongo",
+      "title": "Kongo",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "kongo-001",
+          "title": "01. Kongo",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Kongo/01%20Kongo.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "mantuwa",
+      "title": "Mantuwa",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "mantuwa-001",
+          "title": "01 Mantuwa",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Mantuwa/01%20Mantuwa.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "lokaci",
+      "title": "Lokaci",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "lokaci-001",
+          "title": "01. Lokaci",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Lokaci/01_Lokaci.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "matasa",
+      "title": "Matasa",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "matasa-001",
+          "title": "01. Matasa",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Matasa/01%20Matasa.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "wa-ya-kashe-malam-jafar",
+      "title": "Wa Ya Kashe Malam Ja'afar",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "wa-ya-kashe-malam-jafar-001",
+          "title": "01. Wa Ya Kashe Malam Jafar",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Wa-Ya-Kashe-Malam-Jafar/01%20Wa%20Ya%20Kashe%20Malam%20Jafar.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "karen-bana",
+      "title": "Karen Bana",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "karen-bana-001",
+          "title": "01 Karen Bana",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Karen-Bana/01%20Karen%20Bana.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "demokuradiyyah",
+      "title": "Demokuradiyyah",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "demokuradiyyah-001",
+          "title": "01 Demokuradiyyah",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Demokuradiyyah/01%20Demokuradiyyah.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "munafurci-dodo",
+      "title": "Munafurci Dodo",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "munafurci-dodo-001",
+          "title": "01 Munafurci Dodo",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Munafurci-Dodo/01_Munafurci%20Dodo.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "waazin-bauchi",
+      "title": "Wa'azin Bauchi",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "waazin-bauchi-001",
+          "title": "01 Wa'azin Bauchi",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Wa-azin-Bauchi/01%20Wa%27azin%20Bauchi.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "jilbab",
+      "title": "Jilbab",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "jilbab-001",
+          "title": "Jilbab 1",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/JILBAB/JILBAB_1.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    },
+    {
+      "id": "amsoshin-tambayoyin-ku",
+      "title": "Amsoshin Tambayoyin Ku",
+      "description": "Audio lessons by Sheikh Albaniy Zaria",
+      "category": "Audio Library",
+      "tracks": [
+        {
+          "id": "amsoshin-tambayoyin-ku-001",
+          "title": "Amsoshin Tambayoyin Ku 1",
+          "trackNumber": 1,
+          "audioUrl": "https://cdn.jsdelivr.net/gh/AlbaniyCentre/Albaniy-Amsoshin-Tambayoyin-ku/Amsoshin%20Tambayoyin%20ku%201.mp3",
+          "reciter": "Sheikh Albaniy Zaria"
+        }
+      ]
+    }
+  ]
+}

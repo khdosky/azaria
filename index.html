@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Albaniy Zaria | The Scholarly Audio Archive</title>
+<style>
+:root{--gold:#c79a43;--gold2:#8e6218;--silver:#b8bec5;--ivory:#fffaf1;--ink:#292824}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#fdfbf6,#e9e4da);color:var(--ink);font-family:Georgia,serif}
+header{padding:34px 20px;text-align:center;background:linear-gradient(120deg,#fffdf8,#e7d4ad);border-bottom:1px solid #d2b16d}
+h1{margin:0;font-size:clamp(2rem,5vw,3.4rem)}header p{color:var(--gold2);margin:8px 0}
+main{max-width:980px;margin:auto;padding:24px 16px}.hero{background:#292824;color:#fff;border-radius:22px;padding:28px;margin-bottom:24px;box-shadow:0 12px 32px #0002}
+.hero strong{color:#e6c77f;letter-spacing:.12em;font:600 .75rem Arial}.hero h2{font-size:2rem;margin:12px 0}.hero p{color:#ddd}
+.search{width:100%;padding:15px;border:1px solid #d6c6a6;border-radius:14px;font-size:1rem;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:18px}
+.card{background:#fff;border:1px solid #e5d9c4;border-radius:17px;padding:18px;box-shadow:0 5px 15px #0000000a}
+.card h3{margin:0 0 8px}.card p{color:#777;font:14px Arial}.card button{border:0;border-radius:20px;padding:10px 15px;background:linear-gradient(120deg,#e8c77e,#a87319);color:#fff;font-weight:bold;cursor:pointer}
+footer{text-align:center;color:#777;padding:28px;font:13px Arial}
+</style></head>
+<body>
+<header><h1>Albaniy Zaria</h1><p>The Scholarly Audio Archive</p></header>
+<main>
+<section class="hero"><strong>A DIGITAL AUDIO LIBRARY</strong><h2>Listen. Learn. Benefit.</h2><p>Explore recorded lessons and lectures of Sheikh Albaniy Zaria.</p></section>
+<input class="search" id="q" placeholder="Search collections and recordings…">
+<section class="grid" id="collections"></section>
+</main><footer>Albaniy Zaria · The Scholarly Audio Archive</footer>
+<script>
+fetch('catalogue/catalogue.json').then(r=>r.json()).then(data=>{
+ const root=document.getElementById('collections');
+ const render=()=>{const q=document.getElementById('q').value.toLowerCase();root.innerHTML='';
+ data.collections.filter(c=>(c.title+' '+c.description+' '+c.tracks.map(t=>t.title).join(' ')).toLowerCase().includes(q)).forEach(c=>{
+ const el=document.createElement('article');el.className='card';
+ const h=document.createElement('h3');h.textContent=c.title;el.appendChild(h);
+ const p=document.createElement('p');p.textContent=c.description;el.appendChild(p);
+ const b=document.createElement('button');b.textContent='View recordings';b.onclick=()=>{alert(c.tracks.map(t=>t.title+'\n'+t.audioUrl).join('\n\n'))};el.appendChild(b);
+ root.appendChild(el);
+ })};
+ document.getElementById('q').addEventListener('input',render);render();
+}).catch(()=>document.getElementById('collections').textContent='Catalogue could not be loaded. Check the catalogue path.');
+</script></body></html>

@@ -1,0 +1,1 @@
+GitHub Pages preview. In repository Settings > Pages, deploy from the root folder. Keep `catalogue/catalogue.json` at the repository root. If publishing from a project subfolder, adjust the fetch path in index.html.

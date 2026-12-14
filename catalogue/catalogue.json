@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "app": "Albaniy Zaria",
+  "owner": "AlbaniyCentre",
+  "generatedAt": null,
+  "repositoryCount": 40,
+  "collectionCount": 40,
+  "trackCount": null,
+  "status": "NOT_YET_GENERATED",
+  "message": "Run scripts/build_catalogue.py or the GitHub Actions workflow to discover every MP3 in the configured repositories."
+}
